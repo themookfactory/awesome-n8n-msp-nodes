@@ -135,6 +135,7 @@
 - [ConnectWise PSA Node](https://mspcopilot.io/n8n-nodes/connectwise-psa) - [ConnectWise PSA](https://www.connectwise.com/platform/psa) PSA integration *(by [@j0dan](https://mspcopilot.io))*
 - [HaloPSA Node](https://www.npmjs.com/package/@avantguardllc/n8n-nodes-halopsa) - [HaloPSA](https://halopsa.com/) professional services automation. *(by [@avantguardllc](https://www.npmjs.com/~avantguardllc))*
 - [ServiceNow Node](https://github.com/n8n-io/n8n/tree/master/packages/nodes-base/nodes/ServiceNow) - [ServiceNow](https://www.servicenow.com/) service management and workflow automation. *(by [n8n.io](https://github.com/n8n-io))*
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ---
 
