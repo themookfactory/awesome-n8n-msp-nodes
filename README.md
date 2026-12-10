@@ -52,6 +52,7 @@
 ## Alerting
 
 ### Monitoring & Uptime
+- [12happy Node](https://github.com/12happyhq/n8n-nodes-12happy) - [12happy](https://www.12hpy.com/) uptime monitors, maintenance windows and down/up alert triggers. *(by [12happyhq](https://github.com/12happyhq))*
 - [UptimeRobot Node](https://github.com/n8n-io/n8n/tree/master/packages/nodes-base/nodes/UptimeRobot) - [UptimeRobot](https://uptimerobot.com/) uptime and website monitoring automation. *(by [n8n.io](https://github.com/n8n-io))*
 
 ### On-Call & Incident Response
