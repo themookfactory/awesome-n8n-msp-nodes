@@ -154,6 +154,8 @@
 
 ## Security
 
+- [n8n-webhook-dlq-starter](https://github.com/mheci/n8n-webhook-dlq-starter) - Zero-dependency HMAC-SHA256 webhook signature verifier & Dead-Letter Queue (DLQ) replay starter for n8n workflows.
+
 ### Endpoint Protection
 - [Huntress Node](https://www.npmjs.com/package/@n8layer/n8n-nodes-huntress) - [Huntress](https://huntress.io/) endpoint protection and threat response. *(by [@n8layer](https://www.npmjs.com/~n8layer))*
 - [SentinelOne Node](https://www.npmjs.com/package/@avantguardllc/n8n-nodes-sentinelone) - [SentinelOne](https://www.sentinelone.com/) endpoint protection and threat response. *(by [@avantguardllc](https://www.npmjs.com/~avantguardllc))*
