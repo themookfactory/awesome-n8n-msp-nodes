@@ -52,6 +52,7 @@
 ## Alerting
 
 ### Monitoring & Uptime
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare model observations across repeated client n8n workflow runs.
 - [UptimeRobot Node](https://github.com/n8n-io/n8n/tree/master/packages/nodes-base/nodes/UptimeRobot) - [UptimeRobot](https://uptimerobot.com/) uptime and website monitoring automation. *(by [n8n.io](https://github.com/n8n-io))*
 
 ### On-Call & Incident Response
